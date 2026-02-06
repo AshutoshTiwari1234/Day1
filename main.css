@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    text-align: center;
+}
+
+header {
+    background: #010701;
+    color: white;
+    padding: 20px;
+}
+
+section {
+    padding: 20px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skill-box {
+    background: #ddd;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+@media (max-width: 600px) {
+    .skills {
+        flex-direction: column;
+        align-items: center;
+    }
+}

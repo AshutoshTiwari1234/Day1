@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>healthy restaurent</title>
+</head>
+<body>
+<ol>
+<li>cofee<li>
+<li>sahi paneer</li>
+<li>alu sabzi</li>
+<li>burger</li>
+
+</ol>
+
+
+
+</body>
+</html>
